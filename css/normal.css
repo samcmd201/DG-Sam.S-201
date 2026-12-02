@@ -26,8 +26,12 @@
 **************************/
 
 html {
+  --bg-invalid: lightpink;
+  --bg-valid: yellow;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
   color-scheme: light dark;
-
+  font-family: system-ui;
   --tekstkleur: light-dark(#0d2a43, white);
   --color: white;
   /* --achtergond: light-dark(#7f89ab, #0d2a43); */
@@ -39,10 +43,10 @@ html {
 
   /* font-size */
 
-  --xxl: 2em;
+  --xxl: clamp(1.875rem, -0.3125rem + 10.9375vw, 6.25rem);
   --xl: 2em;
   --l: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
-  --n: 1em;
+  --n: clamp(0.625rem, 0rem + 3.125vw, 1.875rem);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -71,7 +75,7 @@ img {
 }
 h1 {
   font-family: "Bebas Neue", sans-serif;
-  font-size: 5vw;
+  font-size: var(--xxl);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -82,16 +86,18 @@ h3 {
   margin-bottom: 0em;
 }
 p {
-  font-size: 1vw;
+  font-size: var(--n);
 }
 
 /* DE BODY / WRAPPER */
 
 body {
+  max-width: 103em;
   min-height: 100dvh;
   background-image: var(--gradient);
   color: var(--tekstkleur);
   font-family: "Abel", sans-serif;
+  margin: auto;
 }
 
 /**************************
@@ -141,9 +147,9 @@ article p {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 1.5vw;
+  font-size: var(--n);
 }
-form {
+.keuzew {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -153,5 +159,68 @@ form {
   align-items: center;
   gap: 0.5em;
   margin-bottom: 0.7em;
-  font-size: 1.2vw;
+  font-size: var(--n);
+}
+.formbericht {
+  max-width: 30em;
+}
+.labelp {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+.labelp:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+input,
+textarea {
+  font: inherit;
+}
+fieldset {
+  border: 1px solid var(--highlight-invalid);
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+}
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+.inputp {
+  border: 1px solid var(--highlight-invalid);
+}
+.inputp:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+fieldset:valid {
+  background: var(--bg-valid);
+}
+.versturen {
+  color: rgb(255, 0, 0);
+  padding: 1em;
+  border: 1em;
+  border: solid;
+  border-color: rgb(229, 11, 11);
 }

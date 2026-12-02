@@ -117,9 +117,30 @@ vandaag heb ik zo goed mogelijk mijn Figma ontwerp nagemaakt met html en css. Ik
 </details>
 <details>
 <summary><h1>25 nov les 8 sprint 1</h1></summary>
-Vandaag begon met theorie over de gestalt-principes. Daarna maakte ik een nieuwe schets voor mijn ontwerp waarna wat medestudenten feedback gaven over hoe ik met de theorie mijn ontwerp kan verbeteren. Vervolgens kreeg ik in het practicum van Sanna hulp met de laatste loodjes. Hierdoor lukte het mij om voor light en dark mode een verschillende achtergrond-gradient te krijgen en dat de posters van kleur veranderen. Ook maakte ik een begin aan het maken van variabelen voor kleur en tekst door clamp te gebruiken. 
+Vandaag begon met theorie over de gestalt-principes. Daarna maakte ik een nieuwe schets voor mijn ontwerp waarna wat medestudenten feedback gaven over hoe ik met de theorie mijn ontwerp kan verbeteren. Vervolgens kreeg ik in het practicum van Sanna hulp met de laatste loodjes. Hierdoor lukte het mij om voor light en dark mode een verschillende achtergrond-gradient te krijgen en dat de posters van kleur veranderen. Ook maakte ik een begin aan het maken van variabelen voor kleur en tekst door clamp te gebruiken.
 
   <img width="1500"  alt="image" src="https://github.com/user-attachments/assets/0b42c67e-6170-438f-aaa1-dae5d0e4ba7d" />
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/253a837c-9e30-47d3-a24b-edbefd0cd878" />
+
+</details>
+<details>
+<summary><h1>27 nov les 9 eind sprint 1</h1></summary>
+
+Vandaag heb ik de retrospect gedaan en heb ik feedback gekregen van Sanne. Sanne heeft mij wat handige websites gegeven over geanimeerde carousels om naar te kijken.
+
+</details>
+<details>
+<summary><h1>30 nov les 10 start sprint 2</h1></summary>
+Wat zijn HTML landmark role elements?
+
+Semantische tags om code te ordenen zoals section en nav
+
+Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+
+heading elementen zijn de titels je begint bij h1 en gaat dan naar h2 etc
+
+Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+
+Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 
 </details>

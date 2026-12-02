@@ -114,7 +114,7 @@
         <p>Klik op een poster om er meer over te lezen</p>
       </article>
 
-      <form>
+      <form class="keuzew">
         <h3>customize de weergave</h3>
         <div class="radio-optie">
           <input
@@ -138,6 +138,47 @@
       </form>
     </main>
 
-    <footer></footer>
+    <footer>
+      <form
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        class="formbericht"
+      >
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label class="labelp">
+            Naam
+            <input type="text" name="naam" class="inputp" />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+          <label class="labelp">
+            Email
+            <input type="email" name="mail" required class="inputp" />
+          </label>
+          <label class="labelp">
+            <input type="checkbox" required class="inputp" />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label class="labelp">
+            <input type="checkbox" checked required class="inputp" />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+        </fieldset>
+        <label class="labelp">
+          Berichtje
+          <textarea name="bericht"></textarea>
+        </label>
+        <button class="versturen">Versturen</button>
+        <input
+          type="hidden"
+          name="access_key"
+          value="0174182f-4e5e-49bb-94bf-7902c5401324"
+        />
+      </form>
+    </footer>
   </body>
 </html>
