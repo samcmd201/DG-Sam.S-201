@@ -150,6 +150,9 @@ Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd
 
 Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4b10858c-6e93-48b7-a8e4-400b0388f5a8" />
+
+
 </details>
 <details>
 <summary><h1>2 dec les 11 srint 2</h1></summary>
