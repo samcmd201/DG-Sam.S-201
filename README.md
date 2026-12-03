@@ -147,7 +147,7 @@ Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 </details>
 <details>
 <summary><h1>2 dec les 11 srint 2</h1></summary>
-Vandaag heb ik gewerkt met de screenreader en heb ik geofend met het navigeren van een website met alleen het toetsenbord
+Vandaag heb ik gewerkt met de screenreader en heb ik geofend met het navigeren van een website met alleen het toetsenbord. Ook heb ik een spiekbriefje gemaakt.
 
 Wat is een wireflow en wat heb je er aan? een wireflow is een combinatie van een flow chart en wireframes
 Wat zijn dark UX patterns? Geef drie voorbeelden...
