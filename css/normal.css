@@ -26,8 +26,7 @@
 **************************/
 
 html {
-  --bg-invalid: lightpink;
-  --bg-valid: yellow;
+  --formkleur: #83b7c7;
   --highlight-valid: green;
   --highlight-invalid: deeppink;
   color-scheme: light dark;
@@ -163,6 +162,9 @@ article p {
 }
 .formbericht {
   max-width: 30em;
+  background-color: var(--formkleur);
+  padding: 1em;
+  border-radius: 1em;
 }
 .labelp {
   display: grid;
@@ -187,7 +189,6 @@ fieldset {
   border: 1px solid var(--highlight-invalid);
   border: none;
   padding: 1em;
-  background: var(--bg-invalid);
   margin-block-end: 1em;
 }
 legend {
@@ -214,13 +215,10 @@ input:valid:focus,
 textarea:valid:focus {
   outline: 0.2em solid var(--highlight-valid);
 }
-fieldset:valid {
-  background: var(--bg-valid);
-}
+
 .versturen {
-  color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);
+  background-color: #7f89ab;
   padding: 1em;
   border: 1em;
-  border: solid;
-  border-color: rgb(229, 11, 11);
 }

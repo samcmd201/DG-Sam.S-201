@@ -131,6 +131,7 @@ Vandaag heb ik de retrospect gedaan en heb ik feedback gekregen van Sanne. Sanne
 </details>
 <details>
 <summary><h1>30 nov les 10 start sprint 2</h1></summary>
+Vandaag heb ik nagedacht over hoe ik met de data van de bezoekers van mijn garden wil omgaan en hoe ik dit kan vormgeven 
 Wat zijn HTML landmark role elements?
 
 Semantische tags om code te ordenen zoals section en nav
@@ -142,5 +143,17 @@ heading elementen zijn de titels je begint bij h1 en gaat dan naar h2 etc
 Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 
 Ik klik zelf altijd op alleen essentieel als ik die keuze heb
+
+</details>
+<details>
+<summary><h1>2 dec les 11 srint 2</h1></summary>
+Vandaag heb ik gewerkt met de screenreader en heb ik geofend met het navigeren van een website met alleen het toetsenbord
+
+Wat is een wireflow en wat heb je er aan? een wireflow is een combinatie van een flow chart en wireframes
+Wat zijn dark UX patterns? Geef drie voorbeelden...
+misleidende ontwerp technieken hard to cancel, fake scarcity en fake social proof
+Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component? dat het niet misleidend is
+
+spiekbriefje: tab en control + option < > om te navigeren, command f5 narrator uit, control stil, shift control option command < narator stem, control option u lijst openen.
 
 </details>
