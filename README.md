@@ -128,6 +128,12 @@ Vandaag begon met theorie over de gestalt-principes. Daarna maakte ik een nieuwe
 
 Vandaag heb ik de retrospect gedaan en heb ik feedback gekregen van Sanne. Sanne heeft mij wat handige websites gegeven over geanimeerde carousels om naar te kijken.
 
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/4ac8b8b7-3e62-43b0-bc9c-a4ad57b8b4ed" />
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/deb714d8-6045-45b0-bfdb-64e6f2cf2520" />
+<img width="550"  alt="image" src="https://github.com/user-attachments/assets/8df0b334-e773-42bd-b57f-375f7886008c" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/46b6a38a-6fc7-4c01-82a3-e4d7ac4ec568" />
+
+
 </details>
 <details>
 <summary><h1>30 nov les 10 start sprint 2</h1></summary>
