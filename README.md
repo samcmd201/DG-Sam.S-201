@@ -133,7 +133,6 @@ Vandaag heb ik de retrospect gedaan en heb ik feedback gekregen van Sanne. Sanne
 <img width="350"  alt="image" src="https://github.com/user-attachments/assets/8df0b334-e773-42bd-b57f-375f7886008c" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/46b6a38a-6fc7-4c01-82a3-e4d7ac4ec568" />
 
-
 </details>
 <details>
 <summary><h1>30 nov les 10 start sprint 2</h1></summary>
@@ -152,11 +151,12 @@ Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/4b10858c-6e93-48b7-a8e4-400b0388f5a8" />
 
-
 </details>
 <details>
 <summary><h1>2 dec les 11 srint 2</h1></summary>
 Vandaag heb ik gewerkt met de screenreader en heb ik geofend met het navigeren van een website met alleen het toetsenbord. Ook heb ik een spiekbriefje gemaakt.
+
+test test test
 
 Wat is een wireflow en wat heb je er aan? een wireflow is een combinatie van een flow chart en wireframes
 Wat zijn dark UX patterns? Geef drie voorbeelden...
