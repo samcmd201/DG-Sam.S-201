@@ -156,8 +156,6 @@ Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 <summary><h1>2 dec les 11 srint 2</h1></summary>
 Vandaag heb ik gewerkt met de screenreader en heb ik geofend met het navigeren van een website met alleen het toetsenbord. Ook heb ik een spiekbriefje gemaakt.
 
-test test test
-
 Wat is een wireflow en wat heb je er aan? een wireflow is een combinatie van een flow chart en wireframes
 Wat zijn dark UX patterns? Geef drie voorbeelden...
 misleidende ontwerp technieken hard to cancel, fake scarcity en fake social proof
@@ -165,4 +163,30 @@ Waar moet je als ontwerper rekening mee houden bij het maken van een human conse
 
 spiekbriefje: tab en control + option < > om te navigeren, command f5 narrator uit, control stil, shift control option command < narator stem, control option u lijst openen.
 
+</details>
+<details>
+<summary><h1>7 dec les 12 sprint 2</h1></summary>
+screenreader
+Headings
+Is de structuur logisch? ja 
+Geeft elk kopje goed aan wat er onder het kopje valt? ik heb nog niet echt kopjes
+
+Interactie elementen
+link, button, dialog, details/summary, inputs
+Zijn ze opgenomen in het de overzichten met interactie elementen? ja de radiobuttons wel maar de verstuur knop van formulier volgensmij niet
+Geeft elke link goed aan waar naartoe gelinkt wordt?
+Heeft elke button een heldere naam? ja
+
+Interactie elementen
+link, button, dialog, details/summary, inputs…
+Zijn ze allemaal te bereiken met het toetsenbord?
+Is de volgorde logisch (focus-volgorde - gelijk aan visuele volgorde)?
+Zijn er :focus en :active states?
+Is er een skip to content link?
+
+Ik loop achter omdat ik ziek was dus ik heb ook veel tijd besteed aan mijn achterstand wegwerken ik heb de practica's gedaan dit ging best goed en ik heb geprobeerd de animatie na te maken van de website die Sanna mij had gegeven dit lukt helaas niet.
+
+</details>
+<details>
+<summary><h1>9 dec les 13 spirnt 2</h1></summary>
 </details>

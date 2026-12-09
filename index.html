@@ -18,20 +18,24 @@
   </head>
   <body>
     <header>
-      <h1>Welkom in mijn gallery</h1>
+      <h1>Welkom in mijn <span lang="en">gallery</span></h1>
     </header>
 
     <main>
+      <!--poster carousel-->
+
       <article>
         <nav>
-          <ul>
+          <ul class="carousel">
             <li>
-              <button class="poster-1-normaal">
+              <button class="poster1">
                 <picture>
+                  <!--dark mode poster-->
                   <source
                     srcset="./images/vampier-poster-dm.png"
                     media="(prefers-color-scheme: dark)"
                   />
+                  <!--light mode poster-->
                   <img
                     src="./images/vampier-poster-lm.png"
                     alt="poster 1 waar de mond van een vampier te zien is met op de achtergrond de tekst bite me"
@@ -42,10 +46,12 @@
             <li>
               <button class="poster2">
                 <picture>
+                  <!--dark mode poster-->
                   <source
                     srcset="./images/frenkie-poster-dm.png"
                     media="(prefers-color-scheme: dark)"
                   />
+                  <!--light mode poster-->
                   <img
                     src="./images/frenkie-poster-lm.png"
                     alt="poster 2 over voetballer Frenkie de Jong"
@@ -56,10 +62,12 @@
             <li>
               <button class="poster3">
                 <picture>
+                  <!--dark mode poster-->
                   <source
                     srcset="./images/fc-poster-dm.png"
                     media="(prefers-color-scheme: dark)"
                   />
+                  <!--light mode poster-->
                   <img
                     src="./images/fc-poster-lm.png"
                     alt="poster 3 waar de film Fightclub te zien is"
@@ -70,10 +78,12 @@
             <li>
               <button class="poster4">
                 <picture>
+                  <!--dark mode poster-->
                   <source
                     srcset="./images/mbappe-dm.png"
                     media="(prefers-color-scheme: dark)"
                   />
+                  <!--light mode poster-->
                   <img
                     src="./images/mbappe-lm.png"
                     alt="poster 4 over voetballer Kylian Mbappe"
@@ -84,10 +94,12 @@
             <li>
               <button class="poster5">
                 <picture>
+                  <!--dark mode poster-->
                   <source
                     srcset="./images/itwelcometoderry-dm.png"
                     media="(prefers-color-scheme: dark)"
                   />
+                  <!--light mode poster-->
                   <img
                     src="./images/itwelcometoderry-lm.png"
                     alt="poster 5 over de serie It welcome to derry"
@@ -98,13 +110,79 @@
             <li>
               <button class="poster6">
                 <picture>
+                  <!--dark mode poster-->
                   <source
                     srcset="./images/jazz-dm.png"
                     media="(prefers-color-scheme: dark)"
                   />
+                  <!--light mode poster-->
                   <img
                     src="./images/jazz-lm.png"
                     alt="poster 6 waar een jazzspeler te zien is"
+                  />
+                </picture>
+              </button>
+            </li>
+            <li>
+              <button class="poster7">
+                <picture>
+                  <!--dark mode poster-->
+                  <source
+                    srcset="./images/babygroot-dm.png"
+                    media="(prefers-color-scheme: dark)"
+                  />
+                  <!--light mode poster-->
+                  <img
+                    src="./images/babygroot-lm.png"
+                    alt="poster 7 waar babygroot te zien is"
+                  />
+                </picture>
+              </button>
+            </li>
+            <li>
+              <button class="poster8">
+                <picture>
+                  <!--dark mode poster-->
+                  <source
+                    srcset="./images/mike-tyson-dm.png"
+                    media="(prefers-color-scheme: dark)"
+                  />
+                  <!--light mode poster-->
+                  <img
+                    src="images/mike-tyson-lm.png"
+                    alt="poster 8 waar bokser Mike Tyson te zien is"
+                  />
+                </picture>
+              </button>
+            </li>
+            <li>
+              <button class="poster9">
+                <picture>
+                  <!--dark mode poster-->
+                  <source
+                    srcset="./images/damson-idris-dm.png"
+                    media="(prefers-color-scheme: dark)"
+                  />
+                  <!--light mode poster-->
+                  <img
+                    src="images/damson-idris-lm.png"
+                    alt="poster 9 waar acteur Damson Idris te zien is"
+                  />
+                </picture>
+              </button>
+            </li>
+            <li>
+              <button class="poster10">
+                <picture>
+                  <!--dark mode poster-->
+                  <source
+                    srcset="./images/charles-leclerc-dm.png"
+                    media="(prefers-color-scheme: dark)"
+                  />
+                  <!--light mode poster-->
+                  <img
+                    src="images/charles-leclerc-lm.png"
+                    alt="poster 9 waar formule 1 coureur Charles Leclerc te zien is"
                   />
                 </picture>
               </button>
@@ -114,8 +192,10 @@
         <p>Klik op een poster om er meer over te lezen</p>
       </article>
 
+      <!--weergave keuze menu-->
+
       <form class="keuzew">
-        <h3>customize de weergave</h3>
+        <h3><span lang="en">customize</span> de weergave</h3>
         <div class="radio-optie">
           <input
             type="radio"
@@ -138,47 +218,70 @@
       </form>
     </main>
 
-    <footer>
-      <form
-        action="https://api.web3forms.com/submit"
-        method="POST"
-        class="formbericht"
-      >
-        <fieldset>
-          <legend>Jouw berichtje</legend>
-          <label class="labelp">
-            Naam
-            <input type="text" name="naam" class="inputp" />
-          </label>
-        </fieldset>
+    <!--berichtformulier-->
 
-        <fieldset>
-          <legend>Even checken</legend>
+    <footer>
+      <button
+        commandfor="neem-contact-op"
+        command="show-modal"
+        class="knopcontact"
+      >
+        neem contact op
+      </button>
+
+      <dialog id="neem-contact-op" closedby="any">
+        <form
+          action="https://api.web3forms.com/submit"
+          method="POST"
+          class="formbericht"
+        >
+          <button
+            type="button"
+            class="close"
+            aria-label="sluit bericht"
+            commandfor="neem-contact-op"
+            command="close"
+          >
+            X
+          </button>
+          <fieldset>
+            <legend>Jouw berichtje</legend>
+            <label class="labelp">
+              Naam
+              <input type="text" name="naam" class="inputp" />
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Even checken</legend>
+            <label class="labelp">
+              Email
+              <input type="email" name="mail" required class="inputp" />
+            </label>
+            <label class="labelp">
+              <input type="checkbox" required class="inputp" />
+              Ik ga er mee akkoord om deze gegevens te delen, er worden alleen
+              essentiële gegevens opgeslagen om de website te verbeteren ik deel
+              jouw gegevens niet met derden en bewaar je gegevens niet langer
+              dan nodig.
+            </label>
+            <label class="labelp">
+              <input type="checkbox" checked required class="inputp" />
+              Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+            </label>
+          </fieldset>
           <label class="labelp">
-            Email
-            <input type="email" name="mail" required class="inputp" />
+            Berichtje
+            <textarea name="bericht"></textarea>
           </label>
-          <label class="labelp">
-            <input type="checkbox" required class="inputp" />
-            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
-            maar wil voor welke prijs dan ook, voor altijd.
-          </label>
-          <label class="labelp">
-            <input type="checkbox" checked required class="inputp" />
-            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
-          </label>
-        </fieldset>
-        <label class="labelp">
-          Berichtje
-          <textarea name="bericht"></textarea>
-        </label>
-        <button class="versturen">Versturen</button>
-        <input
-          type="hidden"
-          name="access_key"
-          value="0174182f-4e5e-49bb-94bf-7902c5401324"
-        />
-      </form>
+          <button class="versturen">Versturen</button>
+          <input
+            type="hidden"
+            name="access_key"
+            value="0174182f-4e5e-49bb-94bf-7902c5401324"
+          />
+        </form>
+      </dialog>
     </footer>
   </body>
 </html>

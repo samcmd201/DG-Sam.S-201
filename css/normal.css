@@ -27,8 +27,8 @@
 
 html {
   --formkleur: #83b7c7;
-  --highlight-valid: green;
-  --highlight-invalid: deeppink;
+  --highlight-valid: rgb(138, 198, 233);
+  --highlight-invalid: rgb(70, 68, 183);
   color-scheme: light dark;
   font-family: system-ui;
   --tekstkleur: light-dark(#0d2a43, white);
@@ -72,13 +72,6 @@ html {
 img {
   width: 100%;
 }
-h1 {
-  font-family: "Bebas Neue", sans-serif;
-  font-size: var(--xxl);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
 h3 {
   font-family: "Bebas Neue", sans-serif;
   font-size: var(--l);
@@ -102,28 +95,23 @@ body {
 /**************************
 * MARK: Header
 **************************/
-
-header {
-}
-
-/**************************
-* MARK: Footer
-**************************/
-
-footer {
-}
-
-/**************************
-* MARK: Main
-**************************/
-
-main {
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: var(--xxl);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /**************************
 * MARK: Section ...
 **************************/
-button {
+
+/**************************
+* MARK: Main
+**************************/
+
+main button {
   width: 100%;
   background: none;
   border: none;
@@ -133,15 +121,21 @@ button {
   cursor: pointer;
 }
 
-ul {
-  margin-left: -2.5em;
+.carousel {
+  margin: 0;
+  padding: 1em;
   list-style: none;
-  display: grid;
+  display: flex;
+  flex-wrap: nowrap;
   gap: 1em;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-  grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
 }
-
+.carousel li {
+  flex: 0 0 15em;
+  scroll-snap-align: center;
+}
 article p {
   display: flex;
   justify-content: center;
@@ -160,6 +154,51 @@ article p {
   margin-bottom: 0.7em;
   font-size: var(--n);
 }
+.poster1:hover img,
+.poster1:focus img {
+  content: url(../images/vampier.png);
+}
+.poster2:hover img,
+.poster2:focus img {
+  content: url(../images/frenkie-poster.png);
+}
+.poster3:hover img,
+.poster3:focus img {
+  content: url(../images/fc-poster.png);
+}
+.poster4:hover img,
+.poster4:focus img {
+  content: url(../images/mbappe.png);
+}
+.poster5:hover img,
+.poster5:focus img {
+  content: url(../images/itwelcometoderry.png);
+}
+.poster6:hover img,
+.poster6:focus img {
+  content: url(../images/jazz.png);
+}
+.poster7:hover img,
+.poster7:focus img {
+  content: url(../images/babygroot-poster.png);
+}
+.poster8:hover img,
+.poster8:focus img {
+  content: url(../images/mike-tyson-poster.png);
+}
+.poster9:hover img,
+.poster9:focus img {
+  content: url(../images/damson-idris.png);
+}
+.poster10:hover img,
+.poster10:focus img {
+  content: url(../images/charles-leclerc-poster.png);
+}
+
+/**************************
+* MARK: Footer
+**************************/
+
 .formbericht {
   max-width: 30em;
   background-color: var(--formkleur);
@@ -218,7 +257,62 @@ textarea:valid:focus {
 
 .versturen {
   color: rgb(255, 255, 255);
-  background-color: #7f89ab;
+  background-color: gray;
   padding: 1em;
   border: 1em;
+}
+footer dialog::backdrop {
+  background: rgba(109, 108, 123, 0.8);
+  backdrop-filter: blur(0.25em);
+}
+html:has(header dialog:open) {
+  overflow: clip;
+  scrollbar-gutter: stable;
+}
+dialog button.close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3em;
+  aspect-ratio: 1;
+}
+.knopcontact {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: 100000000;
+}
+footer > button:nth-of-type(1) {
+  background-color: #eabb4d;
+  color: white;
+  border: none;
+  padding: 1em;
+  right: 1em;
+  bottom: 1em;
+  border-radius: 0.5em;
+}
+form:valid button {
+  background-color: #7f89ab;
+}
+fieldset input[type="text"] {
+  padding: 0.5em;
+  width: 32ch;
+}
+fieldset input[type="email"] {
+  padding: 0.5em;
+  width: 40ch;
+}
+
+.webring ul {
+  padding-left: 0;
+}
+.webring li {
+  list-style: none;
+}
+.webring li a {
+  background-color: #eabb4d;
+  color: white;
+  padding: 1em 4em 1em 4em;
+  border-radius: 0.5em;
+  text-decoration: none;
 }
