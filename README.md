@@ -166,27 +166,39 @@ spiekbriefje: tab en control + option < > om te navigeren, command f5 narrator u
 </details>
 <details>
 <summary><h1>7 dec les 12 sprint 2</h1></summary>
-screenreader
+Vandaag begon met de bi weekly geek waar we nadachten over wat kwesties die met Ai te maken hebben. Vervolgens ben ik mijn website gaan testen met de screenreader en het toetsenbord. 
+Screenreader
 Headings
 Is de structuur logisch? ja 
 Geeft elk kopje goed aan wat er onder het kopje valt? ik heb nog niet echt kopjes
 
 Interactie elementen
 link, button, dialog, details/summary, inputs
-Zijn ze opgenomen in het de overzichten met interactie elementen? ja de radiobuttons wel maar de verstuur knop van formulier volgensmij niet
-Geeft elke link goed aan waar naartoe gelinkt wordt?
+Zijn ze opgenomen in het de overzichten met interactie elementen? ja de radiobuttons wel maar de verstuur knop van formulier volgensmij niet.
+Geeft elke link goed aan waar naartoe gelinkt wordt? ik gebruik nog niet echt links die ergens anders heen gaan.
 Heeft elke button een heldere naam? ja
 
+Toetsenbord
 Interactie elementen
 link, button, dialog, details/summary, inputs…
-Zijn ze allemaal te bereiken met het toetsenbord?
-Is de volgorde logisch (focus-volgorde - gelijk aan visuele volgorde)?
-Zijn er :focus en :active states?
-Is er een skip to content link?
+Zijn ze allemaal te bereiken met het toetsenbord? ja
+Is de volgorde logisch (focus-volgorde - gelijk aan visuele volgorde)? ja
+Zijn er :focus en :active states? ja
+Is er een skip to content link? nee omdat ik nog niet zoveel content heb en geen menu
 
-Ik loop achter omdat ik ziek was dus ik heb ook veel tijd besteed aan mijn achterstand wegwerken ik heb de practica's gedaan dit ging best goed en ik heb geprobeerd de animatie na te maken van de website die Sanna mij had gegeven dit lukt helaas niet.
+Ik loop achter omdat ik ziek was dus ik heb ook veel tijd besteed aan mijn achterstand wegwerken ik heb de practica's gedaan dit ging best goed en ik heb geprobeerd de animatie na te maken van de website die Sanne mij had gegeven dit lukte helaas niet.
+
+checkout vragen:
+Waar staat WCAG en A11y voor? toegankelijkheidsrichtlijnen en a11y is een website waar voorbeelden staan hoe je dit kan doen
+
+Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen? screenreader omdat je hier meer shortcuts moet weten
+
+Met welke beperking rekening houden vind je het meest lastig? kleurenblind omdat dit veel verandert voor de vormgeving
+Vind je dat je beperkt wordt in wat je kunt ontwerpen? ja
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden? nee ik vind dit nog moeilijk omdat ik nog niet goed ben in coderen
 
 </details>
 <details>
 <summary><h1>9 dec les 13 spirnt 2</h1></summary>
+Ik ben vandaag begonnnen met het toevoegen van de andere posters en het maken van een hover effect, en zorgen dat er genoeg contrast is.Ook heb ik wat dingen toegepast die Sanne in de les had uitgelegd zoals lang in een span zetten voor engelse woorden. waar ik nu aan ga werken is maken van een popover als je op een poster klikt om er meer over te lezen, dit ga ik denk ik met een dialog doen. Ook merkte ik dat er nog wat toegangelijk en responsiveness dingen aangepast moeten worden. ook moet ik nog een knop maken om van light naar darkmodus te gaan. Daarna ga ik nog een keer proberen de animatie werkent te maken. 
 </details>

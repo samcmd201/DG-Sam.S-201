@@ -26,7 +26,7 @@
 **************************/
 
 html {
-  --formkleur: #83b7c7;
+  --formkleur: #eabb4d;
   --highlight-valid: rgb(138, 198, 233);
   --highlight-invalid: rgb(70, 68, 183);
   color-scheme: light dark;
