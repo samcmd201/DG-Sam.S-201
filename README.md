@@ -137,15 +137,15 @@ Vandaag heb ik de retrospect gedaan en heb ik feedback gekregen van Sanne. Sanne
 <details>
 <summary><h1>30 nov les 10 start sprint 2</h1></summary>
 Vandaag heb ik nagedacht over hoe ik met de data van de bezoekers van mijn garden wil omgaan en hoe ik dit kan vormgeven 
-Wat zijn HTML landmark role elements?
+<h2>Wat zijn HTML landmark role elements?</h2>
 
 Semantische tags om code te ordenen zoals section en nav
 
-Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+<h2>Wat zijn heading elementen en hoe horen deze 'genest' te worden?</h2>
 
 heading elementen zijn de titels je begint bij h1 en gaat dan naar h2 etc
 
-Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+<h2>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</h2>
 
 Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 
@@ -156,10 +156,12 @@ Ik klik zelf altijd op alleen essentieel als ik die keuze heb
 <summary><h1>2 dec les 11 srint 2</h1></summary>
 Vandaag heb ik gewerkt met de screenreader en heb ik geofend met het navigeren van een website met alleen het toetsenbord. Ook heb ik een spiekbriefje gemaakt.
 
-Wat is een wireflow en wat heb je er aan? een wireflow is een combinatie van een flow chart en wireframes
-Wat zijn dark UX patterns? Geef drie voorbeelden...
+<h2>Wat is een wireflow en wat heb je er aan?</h2> 
+een wireflow is een combinatie van een flow chart en wireframes
+<h2>Wat zijn dark UX patterns? Geef drie voorbeelden...</h2>
 misleidende ontwerp technieken hard to cancel, fake scarcity en fake social proof
-Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component? dat het niet misleidend is
+<h2>Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?</h2> 
+dat het niet misleidend is
 
 spiekbriefje: tab en control + option < > om te navigeren, command f5 narrator uit, control stil, shift control option command < narator stem, control option u lijst openen.
 
@@ -188,14 +190,19 @@ Is er een skip to content link? nee omdat ik nog niet zoveel content heb en geen
 
 Ik loop achter omdat ik ziek was dus ik heb ook veel tijd besteed aan mijn achterstand wegwerken ik heb de practica's gedaan dit ging best goed en ik heb geprobeerd de animatie na te maken van de website die Sanne mij had gegeven dit lukte helaas niet.
 
-checkout vragen:
-Waar staat WCAG en A11y voor? toegankelijkheidsrichtlijnen en a11y is een website waar voorbeelden staan hoe je dit kan doen
+<h2>checkout vragen:</h2>
+<h2>Waar staat WCAG en A11y voor?</h2> 
+toegankelijkheidsrichtlijnen en a11y is een website waar voorbeelden staan hoe je dit kan doen
 
-Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen? screenreader omdat je hier meer shortcuts moet weten
+<h2>Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?</h2> 
+screenreader omdat je hier meer shortcuts moet weten
 
-Met welke beperking rekening houden vind je het meest lastig? kleurenblind omdat dit veel verandert voor de vormgeving
-Vind je dat je beperkt wordt in wat je kunt ontwerpen? ja
-Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden? nee ik vind dit nog moeilijk omdat ik nog niet goed ben in coderen
+<h2>Met welke beperking rekening houden vind je het meest lastig?</h2> 
+kleurenblind omdat dit veel verandert voor de vormgeving
+<h2>Vind je dat je beperkt wordt in wat je kunt ontwerpen?</h2> 
+ja
+<h2>Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?</h2> 
+nee ik vind dit nog moeilijk omdat ik nog niet goed ben in coderen
 
 </details>
 <details>
