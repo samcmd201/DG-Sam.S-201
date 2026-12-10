@@ -167,6 +167,11 @@ spiekbriefje: tab en control + option < > om te navigeren, command f5 narrator u
 <details>
 <summary><h1>7 dec les 12 sprint 2</h1></summary>
 Vandaag begon met de bi weekly geek waar we nadachten over wat kwesties die met Ai te maken hebben. Vervolgens ben ik mijn website gaan testen met de screenreader en het toetsenbord. 
+
+  <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/4edac78e-8c63-493d-b8c6-c5396a1c8c6e" />
+  <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/5c7c852b-4432-445b-8e46-c0832ae563b4" />
+
+
 Screenreader
 Headings
 Is de structuur logisch? ja 
@@ -201,4 +206,6 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <details>
 <summary><h1>9 dec les 13 spirnt 2</h1></summary>
 Ik ben vandaag begonnnen met het toevoegen van de andere posters en het maken van een hover effect, en zorgen dat er genoeg contrast is.Ook heb ik wat dingen toegepast die Sanne in de les had uitgelegd zoals lang in een span zetten voor engelse woorden. waar ik nu aan ga werken is maken van een popover als je op een poster klikt om er meer over te lezen, dit ga ik denk ik met een dialog doen. Ook merkte ik dat er nog wat toegangelijk en responsiveness dingen aangepast moeten worden. ook moet ik nog een knop maken om van light naar darkmodus te gaan. Daarna ga ik nog een keer proberen de animatie werkent te maken. 
+  <img width="1000" alt="image" src="https://github.com/user-attachments/assets/51edb5fe-e3c1-4a2c-bb8a-1143d4b9543a" />
+
 </details>
