@@ -18,17 +18,211 @@
   </head>
   <body>
     <header>
-      <h1>Welkom in mijn <span lang="en">gallery</span></h1>
+      <h1>Welkom in Sam's<span lang="en">gallery</span></h1>
     </header>
 
     <main>
       <!--poster carousel-->
 
       <article>
+       <!--poster popovers-->
+        <dialog id="poster1-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster1-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/vampier.png" alt="poster 1 waar de mond van een vampier te zien is met op de achtergrond de tekst bite me">
+
+    <section class="poster-tekst">
+      <h2>Vampier</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 2-->
+ <dialog id="poster2-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster2-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/frenkie-poster.png" alt="poster 2 over voetballer Frenkie de Jong">
+
+    <section class="poster-tekst">
+      <h2>Frenkie de Jong</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 3-->
+ <dialog id="poster3-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster3-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/fc-poster.png" alt="poster 3 waar de film Fightclub te zien is">
+
+    <section class="poster-tekst">
+      <h2>Fight Club</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 4-->
+<dialog id="poster4-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster4-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/mbappe.png" alt="poster 4 over voetballer Kylian Mbappe">
+
+    <section class="poster-tekst">
+      <h2>Kylian Mbappe</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 5-->
+<dialog id="poster5-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster5-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/itwelcometoderry.png" alt="poster 5 over de serie It welcome to derry">
+
+    <section class="poster-tekst">
+      <h2>It welcome to Derry</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 6-->
+<dialog id="poster6-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster6-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/jazz.png" alt="poster 6 waar een jazzspeler te zien is">
+
+    <section class="poster-tekst">
+      <h2>Jazz</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 7-->
+<dialog id="poster7-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster7-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/babygroot-poster.png" alt="poster 7 waar babygroot te zien is">
+
+    <section class="poster-tekst">
+      <h2>Baby Groot</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 8-->
+<dialog id="poster8-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster8-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/mike-tyson-poster.png" alt="poster 8 waar bokser Mike Tyson te zien is">
+
+    <section class="poster-tekst">
+      <h2>Mike Tyson</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 9-->
+<dialog id="poster9-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster9-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/damson-idris.png" alt="poster 9 waar acteur Damson Idris te zien is">
+
+    <section class="poster-tekst">
+      <h2>Damson Idris</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--popover poster 10-->
+<dialog id="poster10-dialog">
+  <button
+    class="close-poster"
+    commandfor="poster10-dialog"
+    command="close"
+  >
+    X
+  </button>
+
+  <section class="poster-inhoud">
+    <img src="./images/charles-leclerc-poster.png" alt="poster 10 waar formule 1 coureur Charles Leclerc te zien is">
+
+    <section class="poster-tekst">
+      <h2>Charles Leclerc</h2>
+      <p>Hier komt mijn beschrijving over de poster.</p>
+    </section>
+  </section>
+</dialog>
+<!--poster carousel-->
         <nav>
           <ul class="carousel">
+            <!--poster 1-->
             <li>
-              <button class="poster1">
+              <button class="poster1" 
+              commandfor="poster1-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -43,8 +237,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 2-->
             <li>
-              <button class="poster2">
+              <button class="poster2" commandfor="poster2-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -59,8 +255,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 3-->
             <li>
-              <button class="poster3">
+              <button class="poster3"commandfor="poster3-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -75,8 +273,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 4-->
             <li>
-              <button class="poster4">
+              <button class="poster4"commandfor="poster4-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -91,8 +291,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 5-->
             <li>
-              <button class="poster5">
+              <button class="poster5"commandfor="poster5-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -107,8 +309,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 6-->
             <li>
-              <button class="poster6">
+              <button class="poster6"commandfor="poster6-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -123,8 +327,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 7-->
             <li>
-              <button class="poster7">
+              <button class="poster7"commandfor="poster7-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -139,8 +345,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 8-->
             <li>
-              <button class="poster8">
+              <button class="poster8" commandfor="poster8-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -155,8 +363,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 9-->
             <li>
-              <button class="poster9">
+              <button class="poster9"commandfor="poster9-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -171,8 +381,10 @@
                 </picture>
               </button>
             </li>
+            <!--poster 10-->
             <li>
-              <button class="poster10">
+              <button class="poster10"commandfor="poster10-dialog"
+              command="show-modal">
                 <picture>
                   <!--dark mode poster-->
                   <source
@@ -182,7 +394,7 @@
                   <!--light mode poster-->
                   <img
                     src="images/charles-leclerc-lm.png"
-                    alt="poster 9 waar formule 1 coureur Charles Leclerc te zien is"
+                    alt="poster 10 waar formule 1 coureur Charles Leclerc te zien is"
                   />
                 </picture>
               </button>
@@ -214,6 +426,8 @@
             value="Carousel"
           />
           <label for="carousel">Carousel</label>
+         
+          </form>
         </div>
       </form>
     </main>

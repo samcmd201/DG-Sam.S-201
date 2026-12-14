@@ -26,30 +26,32 @@
 **************************/
 
 html {
+  color-scheme: light dark;
+
   --formkleur: #eabb4d;
   --highlight-valid: rgb(138, 198, 233);
   --highlight-invalid: rgb(70, 68, 183);
-  color-scheme: light dark;
-  font-family: system-ui;
-  --tekstkleur: light-dark(#0d2a43, white);
-  --color: white;
-  /* --achtergond: light-dark(#7f89ab, #0d2a43); */
+
+  /* lightmode */
+  --tekstkleur: #0d2a43;
   --gradient: radial-gradient(
     circle,
     rgba(255, 255, 255, 1) 0%,
     rgba(127, 137, 171, 1) 100%
   );
 
-  /* font-size */
-
+  /* tekst */
+  font-family: system-ui;
+  --color: white;
   --xxl: clamp(1.875rem, -0.3125rem + 10.9375vw, 6.25rem);
   --xl: 2em;
   --l: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
   --n: clamp(0.625rem, 0rem + 3.125vw, 1.875rem);
 }
-
+/* darkmode */
 @media (prefers-color-scheme: dark) {
   html {
+    --tekstkleur: white;
     --gradient: radial-gradient(
       circle,
       rgba(60, 101, 133, 1) 0%,
@@ -99,6 +101,8 @@ h1 {
   font-family: "Bebas Neue", sans-serif;
   font-size: var(--xxl);
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.17em;
   justify-content: center;
   align-items: center;
 }
@@ -154,6 +158,7 @@ article p {
   margin-bottom: 0.7em;
   font-size: var(--n);
 }
+
 .poster1:hover img,
 .poster1:focus img {
   content: url(../images/vampier.png);
@@ -194,7 +199,24 @@ article p {
 .poster10:focus img {
   content: url(../images/charles-leclerc-poster.png);
 }
-
+.poster-inhoud img {
+  width: 30%;
+}
+main dialog {
+  width: 70%;
+  background: none;
+}
+.close-poster {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3em;
+  aspect-ratio: 1;
+}
+main dialog::backdrop {
+  background: rgba(109, 108, 123, 0.8);
+  backdrop-filter: blur(0.25em);
+}
 /**************************
 * MARK: Footer
 **************************/
