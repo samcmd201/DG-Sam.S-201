@@ -188,8 +188,11 @@ Toetsenbord
 Interactie elementen
 link, button, dialog, details/summary, inputs…
 Zijn ze allemaal te bereiken met het toetsenbord? ja
+
 Is de volgorde logisch (focus-volgorde - gelijk aan visuele volgorde)? ja
+
 Zijn er :focus en :active states? ja
+
 Is er een skip to content link? nee omdat ik nog niet zoveel content heb en geen menu
 
 Ik loop achter omdat ik ziek was dus ik heb ook veel tijd besteed aan mijn achterstand wegwerken ik heb de practica's gedaan dit ging best goed en ik heb geprobeerd de animatie na te maken van de website die Sanne mij had gegeven dit lukte helaas niet.
@@ -242,6 +245,19 @@ na sprint 1:
 
 Takenlijst voor mezelf: drie weergave varianten maken, formulier extra aandacht geven text en donker textveld haal 2de checkbox weg meer contrast niet groter kunnen maken. knoppen light en dark mode faav icoon heading structuur zorg dat posters centraal staan niet de vormgeving van de website
 
-Ik begon met het proberen te maken van de light dark knoppen maar toen liep ik tegen het probleem aan dat mijn posters die veranderen op basis van light darkmode niet mee veranderen als je op deze knoppen klikt. Ik ga denk ik de light en darkmode poster varianten weghalen zodat deze knoppen goed werken en de content meer naar voren komt.
+Ik begon met het proberen te maken van de light dark knoppen maar toen liep ik tegen het probleem aan dat mijn posters die veranderen op basis van light en darkmode niet mee veranderen als je op deze knoppen klikt. Ik ga denk ik kiezen om of de light en darkmode poster varianten weg te halen zodat deze knoppen goed werken, en de content meer naar voren komt. Of ik kies er voor om geen knoppen te maken voor light en dark en dan verandert het gewoon als de gebruiker op hun device tussen light en dark weergave switchen.
+
+Vervolgens heb ik de popovers gemaakt voor de posters dit heb ik met dialogs gedaan.
+
+</details>
+<details>
+<summary><h1>14 dec les 15 sprint 3 start</summary>
+Vandaag begon sprint 3 ik heb tame impala gekozen en heb hier 10 schetsen voor gekozen Nyo en Lianne vonden de cirkel en met schuine tekst mooi
+
+Leg uit wat er met de volgende termen bedoeld wordt: kerning, ruimte tussen letters tracking ruimte tussen letters, leading ruimte tussen regels, flush-left tekst die links is gecentreerd, flush-right tekst die rechts is gecentreerd, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
+Wat is jouw ideale regellengte (measure)? Leg uit waarom. 60 characters het ligt natuurlijk aan wat er in de regel staat dan is het mischien kleiner maar dit werkt voor het meeste goed
+Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? grootte zodat alle belangrijke elementen groter zijn
+
+Ik heb ook verder gewerkt aan de feedback na sprint 2 ik heb een fav icoon toegevoegd hiervoor heb ik mijn eigen logo gebruikt die ik heb gemaakt in illustrator ook heb ik veel aan het formulier gewerkt zodat het tekstveld niet groter getrokken kan worden het er hetzelfde uitziet met light en darkmode en geen lelijke dialog background en de tweede chekcbox weghalen. wat ik nog moet doen is kijken naar user valid en invalid en de tekst van de checkbox passender maken. Ik heb nog geen keuze gemaakt over de light dark knoppen. En ik moet natuurlijk de weergave varianten maken en aan de opdracht van sprint 3 werken.
 
 </details>

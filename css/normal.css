@@ -28,7 +28,6 @@
 html {
   color-scheme: light dark;
 
-  --formkleur: #eabb4d;
   --highlight-valid: rgb(138, 198, 233);
   --highlight-invalid: rgb(70, 68, 183);
 
@@ -44,9 +43,9 @@ html {
   font-family: system-ui;
   --color: white;
   --xxl: clamp(1.875rem, -0.3125rem + 10.9375vw, 6.25rem);
-  --xl: 2em;
-  --l: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
-  --n: clamp(0.625rem, 0rem + 3.125vw, 1.875rem);
+  --xl: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
+  --l: 2em;
+  --n: clamp(1.5rem, 0rem + 3.125vw, 1.875rem);
 }
 /* darkmode */
 @media (prefers-color-scheme: dark) {
@@ -74,9 +73,9 @@ html {
 img {
   width: 100%;
 }
-h3 {
+h2 {
   font-family: "Bebas Neue", sans-serif;
-  font-size: var(--l);
+  font-size: var(--xl);
   margin-bottom: 0em;
 }
 p {
@@ -151,7 +150,12 @@ article p {
   flex-direction: column;
   align-items: flex-start;
 }
+.keuzew label,
+.keuze input {
+  cursor: pointer;
+}
 .radio-optie {
+  cursor: pointer;
   display: flex;
   align-items: center;
   gap: 0.5em;
@@ -220,12 +224,21 @@ main dialog::backdrop {
 /**************************
 * MARK: Footer
 **************************/
+/**************************
+* bericht formulier
+**************************/
 
 .formbericht {
+  position: relative;
   max-width: 30em;
-  background-color: var(--formkleur);
+  background-color: #d5ecf5;
+  color: black;
   padding: 1em;
   border-radius: 1em;
+}
+.formbericht input,
+.formbericht textarea {
+  background-color: white;
 }
 .labelp {
   display: grid;
@@ -237,6 +250,7 @@ main dialog::backdrop {
   align-items: baseline;
 }
 textarea {
+  resize: none;
   field-sizing: content;
   min-height: 10lh;
   padding: 1em;
@@ -291,22 +305,28 @@ html:has(header dialog:open) {
   overflow: clip;
   scrollbar-gutter: stable;
 }
-dialog button.close {
+.formbericht .close {
   position: absolute;
   top: 0;
   right: 0;
   width: 3em;
   aspect-ratio: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: black;
+  cursor: pointer;
 }
 .knopcontact {
+  cursor: pointer;
   position: fixed;
   right: 0;
   bottom: 0;
   z-index: 100000000;
 }
 footer > button:nth-of-type(1) {
-  background-color: #eabb4d;
-  color: white;
+  background-color: #d5ecf5;
+  color: black;
   border: none;
   padding: 1em;
   right: 1em;
@@ -324,6 +344,13 @@ fieldset input[type="email"] {
   padding: 0.5em;
   width: 40ch;
 }
+footer dialog {
+  background: none;
+  border: none;
+}
+/**************************
+* webring opmaak
+**************************/
 
 .webring ul {
   padding-left: 0;
@@ -332,8 +359,8 @@ fieldset input[type="email"] {
   list-style: none;
 }
 .webring li a {
-  background-color: #eabb4d;
-  color: white;
+  background-color: #d5ecf5;
+  color: black;
   padding: 1em 4em 1em 4em;
   border-radius: 0.5em;
   text-decoration: none;
