@@ -261,3 +261,12 @@ Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie
 Ik heb ook verder gewerkt aan de feedback na sprint 2 ik heb een fav icoon toegevoegd hiervoor heb ik mijn eigen logo gebruikt die ik heb gemaakt in illustrator ook heb ik veel aan het formulier gewerkt zodat het tekstveld niet groter getrokken kan worden het er hetzelfde uitziet met light en darkmode en geen lelijke dialog background en de tweede chekcbox weghalen. wat ik nog moet doen is kijken naar user valid en invalid en de tekst van de checkbox passender maken. Ik heb nog geen keuze gemaakt over de light dark knoppen. En ik moet natuurlijk de weergave varianten maken en aan de opdracht van sprint 3 werken.
 
 </details>
+<details>
+<summary><h1>16 dec sprint 3</h1></summary>
+Ik heb vandaag een begin gemaakt aan de opdracht van deze sprint ik heb het deel van de lyrics die ik wil gebruiken in html gezet, ik heb met clamp verschillende groottes gemaakt en ik heb met font variables gewerk en ik heb een een begin gemaakt aan de grid. 
+Ook heb ik eindelijk een weergave form gemaakt met animatie wat ik nu nog wil doen is de light dark poster varianten verwijderen zodat de content meer centraal staat en ik makkelijk light dark knoppen kan maken. 
+checkout: 
+Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker. als ontwerper als hulpmiddel om overal zelfde witruimte enz te doen en als bezoeker omdat het overzichtelijk geordend is
+Noem drie manieren om chaos in je ontwerp te voorkomen. witruimte, hierarchie en een grid
+Hoeveel gekkigheid moet er in je werk zitten? zoveel je wilt
+</details>

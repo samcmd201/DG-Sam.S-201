@@ -133,11 +133,58 @@ main button {
   gap: 1em;
   width: 100%;
   overflow-x: auto;
+  overflow-y: hidden;
   scroll-snap-type: x mandatory;
+  white-space: nowrap;
+  scrollbar-width: none;
+  padding: 7em 50%;
 }
 .carousel li {
   flex: 0 0 15em;
   scroll-snap-align: center;
+  display: inline-block;
+  view-timeline-name: --li-in-and-out-of-view;
+  view-timeline-axis: inline;
+  animation: linear adjust-z-index both;
+  animation-timeline: --li-in-and-out-of-view;
+  perspective: 40em;
+}
+.carousel li button {
+  height: auto;
+  overflow: visible;
+}
+.carousel li img {
+  animation: linear rotate-cover both;
+  animation-timeline: --li-in-and-out-of-view;
+  box-shadow: 0 0.2em 2em rgba(0, 0, 0, 5);
+}
+@keyframes adjust-z-index {
+  0% {
+    z-index: 1;
+  }
+  50% {
+    z-index: 100; /* When at the center, be on top */
+  }
+  100% {
+    z-index: 1;
+  }
+}
+@keyframes rotate-cover {
+  0% {
+    transform: translateX(-100%) rotateY(-45deg);
+  }
+  35% {
+    transform: translateX(0) rotateY(-45deg);
+  }
+  50% {
+    transform: rotateY(0deg) translateZ(1em) scale(1.5);
+  }
+  65% {
+    transform: translateX(0) rotateY(45deg);
+  }
+  100% {
+    transform: translateX(100%) rotateY(45deg);
+  }
 }
 article p {
   display: flex;
@@ -239,6 +286,7 @@ main dialog::backdrop {
 .formbericht input,
 .formbericht textarea {
   background-color: white;
+  color: black;
 }
 .labelp {
   display: grid;
