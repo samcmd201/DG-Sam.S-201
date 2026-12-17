@@ -252,7 +252,7 @@ Vervolgens heb ik de popovers gemaakt voor de posters dit heb ik met dialogs ged
 </details>
 <details>
 <summary><h1>14 dec les 15 sprint 3 start</summary>
-Vandaag begon sprint 3 ik heb tame impala gekozen en heb hier 10 schetsen voor gekozen Nyo en Lianne vonden de cirkel en met schuine tekst mooi
+Vandaag begon sprint 3 ik heb tame impala gekozen en heb hier 10 schetsen voor gemaakt. Nyo en Lianne vonden de cirkel en met schuine tekst het leukst.
 
 Leg uit wat er met de volgende termen bedoeld wordt: kerning, ruimte tussen letters tracking ruimte tussen letters, leading ruimte tussen regels, flush-left tekst die links is gecentreerd, flush-right tekst die rechts is gecentreerd, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
 Wat is jouw ideale regellengte (measure)? Leg uit waarom. 60 characters het ligt natuurlijk aan wat er in de regel staat dan is het mischien kleiner maar dit werkt voor het meeste goed

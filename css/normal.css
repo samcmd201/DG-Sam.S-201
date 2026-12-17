@@ -47,6 +47,7 @@ html {
   --l: 2em;
   --n: clamp(1.5rem, 0rem + 3.125vw, 1.875rem);
 }
+
 /* darkmode */
 @media (prefers-color-scheme: dark) {
   html {
@@ -58,6 +59,29 @@ html {
       rgba(3, 24, 40, 1) 100%
     );
   }
+}
+/* Handmatig light mode kiezen */
+html:has([value="light-theme"]:checked) {
+  color-scheme: light;
+  --tekstkleur: #0d2a43;
+
+  --gradient: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(127, 137, 171, 1) 100%
+  );
+}
+/* Handmatig dark mode kiezen */
+html:has([value="dark-theme"]:checked) {
+  color-scheme: dark;
+  --tekstkleur: white;
+
+  --gradient: radial-gradient(
+    circle,
+    rgba(60, 101, 133, 1) 0%,
+    rgba(25, 61, 89, 1) 50%,
+    rgba(3, 24, 40, 1) 100%
+  );
 }
 
 /**************************
@@ -130,7 +154,7 @@ main button {
   list-style: none;
   display: flex;
   flex-wrap: nowrap;
-  gap: 1em;
+  gap: 3em;
   width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
@@ -210,46 +234,6 @@ article p {
   font-size: var(--n);
 }
 
-.poster1:hover img,
-.poster1:focus img {
-  content: url(../images/vampier.png);
-}
-.poster2:hover img,
-.poster2:focus img {
-  content: url(../images/frenkie-poster.png);
-}
-.poster3:hover img,
-.poster3:focus img {
-  content: url(../images/fc-poster.png);
-}
-.poster4:hover img,
-.poster4:focus img {
-  content: url(../images/mbappe.png);
-}
-.poster5:hover img,
-.poster5:focus img {
-  content: url(../images/itwelcometoderry.png);
-}
-.poster6:hover img,
-.poster6:focus img {
-  content: url(../images/jazz.png);
-}
-.poster7:hover img,
-.poster7:focus img {
-  content: url(../images/babygroot-poster.png);
-}
-.poster8:hover img,
-.poster8:focus img {
-  content: url(../images/mike-tyson-poster.png);
-}
-.poster9:hover img,
-.poster9:focus img {
-  content: url(../images/damson-idris.png);
-}
-.poster10:hover img,
-.poster10:focus img {
-  content: url(../images/charles-leclerc-poster.png);
-}
 .poster-inhoud img {
   width: 30%;
 }
