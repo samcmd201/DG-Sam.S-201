@@ -81,15 +81,15 @@ Voor het visuele onderzoek heb ik eerst trefwoorden bepaald en op drie manieren 
 <img width="400" alt="Scherm­afbeelding" 2026-11-18 om 21 44 01 src="https://github.com/user-attachments/assets/f64d18ef-a501-44af-b113-1d87c7704766" />
 
 <h2>checkout vragen</h2>
-Leg uit waar het Visual Research in 3 stappen naartoe werkt
+<h2>Leg uit waar het Visual Research in 3 stappen naartoe werkt</h2>
 
 Het visual research helpt om te visualiseren hoe het ontwerp eruit kan komen te zien door te kijken wat er wel bij past en wat niet.
 
-Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).
+<h2>Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).</h2>
 Mijn garden gaat over mijn poster designs. Hierin vertel ik over het procces, probeer ik anderen te inspireren, en mezelf te motiveren om in me vrije tijd te experimenteren met nieuwe technieken. Dit doe ik door mijn poster in een unieke carousel te laten zien met animaties, en mischien een geanimeerde transitie tussen verschillende carousel vormen.
 
-Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen
-onderzoeken.
+<h2>Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen
+onderzoeken.</h2>
 
 Ik zou het liefst mijn eerste idee verder willen uitwerken omdat ik denk dat deze het uniekst is.
 
@@ -254,9 +254,14 @@ Vervolgens heb ik de popovers gemaakt voor de posters dit heb ik met dialogs ged
 <summary><h1>14 dec les 15 sprint 3 start</summary>
 Vandaag begon sprint 3 ik heb tame impala gekozen en heb hier 10 schetsen voor gemaakt. Nyo en Lianne vonden de cirkel en met schuine tekst het leukst.
 
-Leg uit wat er met de volgende termen bedoeld wordt: kerning, ruimte tussen letters tracking ruimte tussen letters, leading ruimte tussen regels, flush-left tekst die links is gecentreerd, flush-right tekst die rechts is gecentreerd, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
-Wat is jouw ideale regellengte (measure)? Leg uit waarom. 60 characters het ligt natuurlijk aan wat er in de regel staat dan is het mischien kleiner maar dit werkt voor het meeste goed
-Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? grootte zodat alle belangrijke elementen groter zijn
+<h2>Leg uit wat er met de volgende termen bedoeld wordt:</h2> 
+kerning, ruimte tussen letters tracking ruimte tussen letters, leading ruimte tussen regels, flush-left tekst die links is gecentreerd, flush-right tekst die rechts is gecentreerd, centered dat de tekst gecentreerd is, justified aan bijde kanten uitlijnne, indent, outdent, modular scale dat je voor verschillende dingen h1 h2 p een tekstgroote geeft, movable type, focus punt waar je als eerst naar kijkt, vijf soorten contrast, spatial tension.
+
+<h2>Wat is jouw ideale regellengte (measure)?</h2> Leg uit waarom. 60 characters het ligt natuurlijk aan wat er in de regel staat dan is het mischien kleiner maar dit werkt voor het meeste goed
+
+<h2>Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? </h2>
+
+grootte zodat alle belangrijke elementen groter zijn
 
 Ik heb ook verder gewerkt aan de feedback na sprint 2 ik heb een fav icoon toegevoegd hiervoor heb ik mijn eigen logo gebruikt die ik heb gemaakt in illustrator ook heb ik veel aan het formulier gewerkt zodat het tekstveld niet groter getrokken kan worden het er hetzelfde uitziet met light en darkmode en geen lelijke dialog background en de tweede chekcbox weghalen. wat ik nog moet doen is kijken naar user valid en invalid en de tekst van de checkbox passender maken. Ik heb nog geen keuze gemaakt over de light dark knoppen. En ik moet natuurlijk de weergave varianten maken en aan de opdracht van sprint 3 werken.
 
@@ -265,8 +270,10 @@ Ik heb ook verder gewerkt aan de feedback na sprint 2 ik heb een fav icoon toege
 <summary><h1>16 dec sprint 3</h1></summary>
 Ik heb vandaag een begin gemaakt aan de opdracht van deze sprint ik heb het deel van de lyrics die ik wil gebruiken in html gezet, ik heb met clamp verschillende groottes gemaakt en ik heb met font variables gewerk en ik heb een een begin gemaakt aan de grid. 
 Ook heb ik eindelijk een weergave form gemaakt met animatie wat ik nu nog wil doen is de light dark poster varianten verwijderen zodat de content meer centraal staat en ik makkelijk light dark knoppen kan maken. 
-checkout: 
-Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker. als ontwerper als hulpmiddel om overal zelfde witruimte enz te doen en als bezoeker omdat het overzichtelijk geordend is
-Noem drie manieren om chaos in je ontwerp te voorkomen. witruimte, hierarchie en een grid
-Hoeveel gekkigheid moet er in je werk zitten? zoveel je wilt
+<h2> checkout: </h2>
+<h2>Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.</h2>
+ als ontwerper als hulpmiddel om overal zelfde witruimte enz te doen en als bezoeker omdat het overzichtelijk geordend is
+<h2>Noem drie manieren om chaos in je ontwerp te voorkomen.</h2> 
+witruimte, hierarchie en een grid
+<h2>Hoeveel gekkigheid moet er in je werk zitten?</h2> zoveel je wilt ligt aan je doel
 </details>
