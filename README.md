@@ -249,16 +249,33 @@ Ik begon met het proberen te maken van de light dark knoppen maar toen liep ik t
 
 Vervolgens heb ik de popovers gemaakt voor de posters dit heb ik met dialogs gedaan.
 
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/30ec141b-03f8-4539-944f-42e38d5d4283" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b7dd2af0-ecfa-4e3a-97ef-888232120294" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e64024c7-3bab-4339-8bcd-f36def2985b7" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/a5121687-80e8-4200-96dc-b1d8f3fb8303" />
+
+
+
+
 </details>
 <details>
 <summary><h1>14 dec les 15 sprint 3 start</summary>
 Vandaag begon sprint 3 ik heb tame impala gekozen en heb hier 10 schetsen voor gemaakt. Nyo en Lianne vonden de cirkel en met schuine tekst het leukst.
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/baefdd4c-9d0e-41db-be4c-b9fd07e3aa8d" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/5484fd69-7625-41c9-8547-a5c53c8856b1" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/ddbee362-547d-40ee-bda9-93deb3d67847" />
+
 
 Leg uit wat er met de volgende termen bedoeld wordt: kerning, ruimte tussen letters tracking ruimte tussen letters, leading ruimte tussen regels, flush-left tekst die links is gecentreerd, flush-right tekst die rechts is gecentreerd, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
 Wat is jouw ideale regellengte (measure)? Leg uit waarom. 60 characters het ligt natuurlijk aan wat er in de regel staat dan is het mischien kleiner maar dit werkt voor het meeste goed
 Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? grootte zodat alle belangrijke elementen groter zijn
 
 Ik heb ook verder gewerkt aan de feedback na sprint 2 ik heb een fav icoon toegevoegd hiervoor heb ik mijn eigen logo gebruikt die ik heb gemaakt in illustrator ook heb ik veel aan het formulier gewerkt zodat het tekstveld niet groter getrokken kan worden het er hetzelfde uitziet met light en darkmode en geen lelijke dialog background en de tweede chekcbox weghalen. wat ik nog moet doen is kijken naar user valid en invalid en de tekst van de checkbox passender maken. Ik heb nog geen keuze gemaakt over de light dark knoppen. En ik moet natuurlijk de weergave varianten maken en aan de opdracht van sprint 3 werken.
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/7953fcf6-7782-4782-9d9f-739658d58659" />
+
+<img width="1000"  alt="image" src="https://github.com/user-attachments/assets/887ac40d-124b-4aeb-9ba7-58fea4db96ad" />
+
 
 </details>
 <details>
@@ -269,4 +286,9 @@ checkout:
 Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker. als ontwerper als hulpmiddel om overal zelfde witruimte enz te doen en als bezoeker omdat het overzichtelijk geordend is
 Noem drie manieren om chaos in je ontwerp te voorkomen. witruimte, hierarchie en een grid
 Hoeveel gekkigheid moet er in je werk zitten? zoveel je wilt
+  
+  <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/7599b8a8-6ed9-4f2c-866e-40e3025034e4" />
+  <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/7221039a-5f63-4884-ace1-a5fc2b0ba31c" />
+
+
 </details>
