@@ -293,7 +293,7 @@ te doen: weergave varianten maken, meer toegankelijkheid en responsiveness, navi
 
 </details>
 <details>
-<summary><h1>in de vakantie</h1></summary>
+<summary><h1>In de vakantie</h1></summary>
 Ik heb de light dark poster varianten verwijdert zodat de content wat centraler staat en ik heb light dark knoppen gemaakt. Daarna ben ik verder gaan werken aan de songtekst. Ik heb geexperimenteerd met line heigt en letter spacing, ik heb ervoor gekozen om sommige woorden meer letter spacing te geven zodat ze langer worden omdat deze in het liedje ook langer worden gezongen. ook heb ik nieuwe variable fonts toegevoegd en transities aan de h1 en h2.
 
 Ook ben ik verder gaan werken aan de garden zelf ik heb de webring weg gehaald en wat kleine aanpassingen gemaakt aan de tekst en popovers ook heb ik wat uitgebreidere alt tekst aan de posters gegeven voor toegankelijkheid. Ik denk dat ik mischien een iets te optimistisch plan had voor mijn garden. Ik merk dat ik het moelijk vind om meerdere weergave varianten te maken al helemaal zonder de hulp van tutorials en AI omdat dit al snel tegen de regels is en als plagiaat wordt gezien. Ik ga proberen om misschien een variant uit te werken waar ik geen moeilijke animatie gebruik zoals waar de posters zweven in de ruimte of organisch zijn afgebeeld omdat ik denk dat ik dit mischien wel zelf kan doen.
