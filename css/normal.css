@@ -27,7 +27,7 @@
 
 html {
   color-scheme: light dark;
-
+  overscroll-behavior: none;
   --highlight-valid: rgb(138, 198, 233);
   --highlight-invalid: rgb(70, 68, 183);
 
@@ -45,7 +45,7 @@ html {
   --xxl: clamp(1.875rem, -0.3125rem + 10.9375vw, 6.25rem);
   --xl: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
   --l: 2em;
-  --n: clamp(1.5rem, 0rem + 3.125vw, 1.875rem);
+  --n: clamp(1rem, 0.52rem + 2.1333vw, 1.8rem);
 }
 
 /* darkmode */
@@ -210,11 +210,14 @@ main button {
     transform: translateX(100%) rotateY(45deg);
   }
 }
-article p {
+header p {
   display: flex;
   justify-content: center;
   align-items: center;
   font-size: var(--n);
+
+  margin-top: -1.5em;
+  text-align: center;
 }
 .keuzew {
   display: flex;
@@ -237,6 +240,16 @@ article p {
 .poster-inhoud img {
   width: 30%;
 }
+.poster-inhoud {
+  display: flex;
+  align-items: flex-start;
+  gap: 2em;
+
+  @media (width < 640px) {
+    flex-direction: column;
+  }
+}
+
 main dialog {
   width: 70%;
   background: none;
@@ -384,7 +397,7 @@ footer dialog {
 * webring opmaak
 **************************/
 
-.webring ul {
+/* .webring ul {
   padding-left: 0;
 }
 .webring li {
@@ -396,4 +409,7 @@ footer dialog {
   padding: 1em 4em 1em 4em;
   border-radius: 0.5em;
   text-decoration: none;
+} */
+.webring {
+  display: none;
 }

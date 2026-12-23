@@ -3,6 +3,16 @@
   font-family: "Seraphs";
   src: url("./fonts/SeraphsVF.woff") format("woff2"); /* Modern Browsers */
 }
+@font-face {
+  font-family: "Nabla";
+  src: url("./fonts/Nabla-Regular-VariableFont_EDPT\,EHLT.ttf");
+}
+@font-face {
+  font-family: "saira stencil";
+  src: url(./fonts/SairaStencil-VariableFont_wdth\,wght.ttf);
+  font-weight: 100 900;
+  font-stretch: 50% 125%;
+}
 /* MARK: items */
 html {
   --xl: clamp(3rem, 1.8rem + 5.3333vw, 5rem);
@@ -14,21 +24,80 @@ body {
   font-variation-settings:
     "wght" 186,
     "SRFS" 22;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 1em;
+
+  gap: 3em;
+
+  margin: 0;
+  padding: 1em;
+  box-sizing: border-box;
   @media (width < 640px) {
     flex-direction: column;
   }
 }
 h1 {
+  font-family: "Nabla", sans-serif;
+  font-variation-settings:
+    "EDPT" 74,
+    "EHLT" 0;
   font-size: var(--xl);
   border: 2px solid black;
+  line-height: 125%;
+  letter-spacing: 0.2em;
+  overflow-wrap: break-word;
+  max-width: 100%;
+
+  font-variation-settings:
+    "EDPT" 0,
+    "EHLT" 0;
+  transition: 1s;
+
+  &:hover {
+    font-variation-settings:
+      "EDPT" 200,
+      "EHLT" 25;
+  }
 }
 h2 {
+  font-family: "saira stencil";
   font-size: var(--l);
+  line-height: 100%;
+  letter-spacing: 0.5em;
+  font-variation-settings:
+    "wght" 100,
+    "wdth" 50;
+  transition: 1s;
+
+  &:hover {
+    font-variation-settings:
+      "wght" 900,
+      "wdth" 125;
+  }
 }
+h1 span {
+  transition-duration: 0.3s;
+  transition-delay: calc(sibling-index() * 0.1s);
+  transition-timing-function: ease-in-out;
+  transition-property: font-weight;
+
+  font-family: "Nabla";
+  font-weight: 100;
+}
+
+h1:hover span {
+  font-weight: 900;
+}
+
 p {
   font-size: var(--n);
+  font-variation-settings:
+    "wght" 134,
+    "SRFS" 16;
+}
+main {
+  max-width: 100%;
+  box-sizing: border-box;
 }
