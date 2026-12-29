@@ -18,6 +18,8 @@ html {
   --xl: clamp(3rem, 1.8rem + 5.3333vw, 5rem);
   --l: clamp(2rem, 1.4rem + 2.6667vw, 3rem);
   --n: clamp(0.8rem, 0.56rem + 1.0667vw, 1.2rem);
+  background-color: black;
+  color: white;
 }
 body {
   font-family: "Seraphs";
@@ -44,7 +46,7 @@ h1 {
     "EDPT" 74,
     "EHLT" 0;
   font-size: var(--xl);
-  border: 2px solid black;
+  border: 2px solid rgb(255, 255, 255);
   line-height: 125%;
   letter-spacing: 0.2em;
   overflow-wrap: break-word;
@@ -66,6 +68,7 @@ h2 {
   font-size: var(--l);
   line-height: 100%;
   letter-spacing: 0.5em;
+
   font-variation-settings:
     "wght" 100,
     "wdth" 50;
@@ -75,6 +78,7 @@ h2 {
     font-variation-settings:
       "wght" 900,
       "wdth" 125;
+    /* rotate: calc(20deg); */
   }
 }
 h1 span {

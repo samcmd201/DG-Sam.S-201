@@ -167,10 +167,10 @@ main button {
   flex: 0 0 15em;
   scroll-snap-align: center;
   display: inline-block;
-  view-timeline-name: --li-in-and-out-of-view;
+  view-timeline-name: --Carousel-animatie;
   view-timeline-axis: inline;
   animation: linear adjust-z-index both;
-  animation-timeline: --li-in-and-out-of-view;
+  animation-timeline: --Carousel-animatie;
   perspective: 40em;
 }
 .carousel li button {
@@ -179,7 +179,7 @@ main button {
 }
 .carousel li img {
   animation: linear rotate-cover both;
-  animation-timeline: --li-in-and-out-of-view;
+  animation-timeline: --Carousel-animatie;
   box-shadow: 0 0.2em 2em rgba(0, 0, 0, 5);
 }
 @keyframes adjust-z-index {
@@ -187,7 +187,7 @@ main button {
     z-index: 1;
   }
   50% {
-    z-index: 100; /* When at the center, be on top */
+    z-index: 100;
   }
   100% {
     z-index: 1;
@@ -198,7 +198,7 @@ main button {
     transform: translateX(-100%) rotateY(-45deg);
   }
   35% {
-    transform: translateX(0) rotateY(-45deg);
+    transform: translateX(0) rotateY(-100deg);
   }
   50% {
     transform: rotateY(0deg) translateZ(1em) scale(1.5);
@@ -207,7 +207,7 @@ main button {
     transform: translateX(0) rotateY(45deg);
   }
   100% {
-    transform: translateX(100%) rotateY(45deg);
+    transform: translateX(100%) rotateY(100deg);
   }
 }
 header p {
@@ -362,22 +362,40 @@ html:has(header dialog:open) {
   color: black;
   cursor: pointer;
 }
-.knopcontact {
-  cursor: pointer;
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  z-index: 100000000;
+
+/* navigatiemenu */
+
+.navigatie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  flex-wrap: wrap;
+  position: relative;
+  top: 2em;
+  padding: 1em;
+  gap: 2em;
 }
-footer > button:nth-of-type(1) {
+
+/* alle drie de knoppen */
+
+.menuknop {
   background-color: #d5ecf5;
   color: black;
   border: none;
   padding: 1em;
-  right: 1em;
-  bottom: 1em;
-  border-radius: 0.5em;
+  border-radius: 1.5em;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
 }
+
+/* hover */
+
+.menuknop:hover {
+  background-color: #b5dce9;
+}
+
 form:valid button {
   background-color: #7f89ab;
 }
@@ -397,7 +415,7 @@ footer dialog {
 * webring opmaak
 **************************/
 
-/* .webring ul {
+.webring ul {
   padding-left: 0;
 }
 .webring li {
@@ -409,7 +427,7 @@ footer dialog {
   padding: 1em 4em 1em 4em;
   border-radius: 0.5em;
   text-decoration: none;
-} */
-.webring {
-  display: none;
 }
+/* .webring {
+  display: none;
+} */
