@@ -1,0 +1,395 @@
+/**************************
+* MARK: Fonts
+**************************/
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url(../fonts/BebasNeue-Regular.ttf);
+  font-weight: 700;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Abel";
+  src: url(../fonts/Abel-Regular.ttf);
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: "The Youth";
+  src: url(../fonts/the-youth.otf);
+  font-weight: 100;
+  font-style: normal;
+}
+
+/**************************
+* MARK: Custom properties / kluertjes en co
+**************************/
+
+html {
+  color-scheme: light dark;
+  overscroll-behavior: none;
+  --highlight-valid: rgb(138, 198, 233);
+  --highlight-invalid: rgb(70, 68, 183);
+
+  /* lightmode */
+  --tekstkleur: #0d2a43;
+  --gradient: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(127, 137, 171, 1) 100%
+  );
+
+  /* tekst */
+  font-family: system-ui;
+  --color: white;
+  --xxl: clamp(1.875rem, -0.3125rem + 10.9375vw, 6.25rem);
+  --xl: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
+  --l: 2em;
+  --n: clamp(1rem, 0.52rem + 2.1333vw, 1.8rem);
+}
+
+/* darkmode */
+@media (prefers-color-scheme: dark) {
+  html {
+    --tekstkleur: white;
+    --gradient: radial-gradient(
+      circle,
+      rgba(60, 101, 133, 1) 0%,
+      rgba(25, 61, 89, 1) 50%,
+      rgba(3, 24, 40, 1) 100%
+    );
+  }
+}
+/* Handmatig light mode kiezen */
+html:has([value="light-theme"]:checked) {
+  color-scheme: light;
+  --tekstkleur: #0d2a43;
+
+  --gradient: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(127, 137, 171, 1) 100%
+  );
+}
+/* Handmatig dark mode kiezen */
+html:has([value="dark-theme"]:checked) {
+  color-scheme: dark;
+  --tekstkleur: white;
+
+  --gradient: radial-gradient(
+    circle,
+    rgba(60, 101, 133, 1) 0%,
+    rgba(25, 61, 89, 1) 50%,
+    rgba(3, 24, 40, 1) 100%
+  );
+}
+
+/**************************
+* MARK: Algemene Styling
+**************************/
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+}
+h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: var(--xl);
+  margin-bottom: 0em;
+}
+p {
+  font-size: var(--n);
+}
+
+/* DE BODY / WRAPPER */
+
+body {
+  max-width: 103em;
+  min-height: 100dvh;
+  background-image: var(--gradient);
+  color: var(--tekstkleur);
+  font-family: "Abel", sans-serif;
+  margin: auto;
+}
+
+/**************************
+* MARK: Header
+**************************/
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: var(--xxl);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.17em;
+  justify-content: center;
+  align-items: center;
+}
+
+/**************************
+* MARK: Section ...
+**************************/
+
+/**************************
+* MARK: Main
+**************************/
+
+main button {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  cursor: pointer;
+}
+
+/* .carousel {
+  margin-inline: auto;
+  margin: 0;
+  padding: 2em;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1em;
+} */
+.carousel {
+  margin: 0 auto;
+  padding: 2em;
+  list-style: none;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 15em));
+
+  justify-content: center;
+  gap: 1.5em;
+  width: 100%;
+  max-width: 80em;
+}
+
+header p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--n);
+
+  margin-top: -1.5em;
+  text-align: center;
+}
+.keuzew {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.keuzew label,
+.keuze input {
+  cursor: pointer;
+}
+.radio-optie {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 0.7em;
+  font-size: var(--n);
+}
+
+.poster-inhoud img {
+  width: 30%;
+  min-width: 20em;
+}
+.poster-inhoud {
+  display: flex;
+  align-items: flex-start;
+  gap: 2em;
+
+  @media (width < 640px) {
+    flex-direction: column;
+  }
+}
+
+main dialog {
+  width: 70%;
+  background: none;
+}
+.close-poster {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3em;
+  aspect-ratio: 1;
+}
+main dialog::backdrop {
+  background: rgba(109, 108, 123, 0.8);
+  backdrop-filter: blur(0.25em);
+}
+/**************************
+* MARK: Footer
+**************************/
+/**************************
+* bericht formulier
+**************************/
+
+.formbericht {
+  position: relative;
+  max-width: 30em;
+  background-color: #d5ecf5;
+  color: black;
+  padding: 1em;
+  border-radius: 1em;
+}
+.formbericht input,
+.formbericht textarea {
+  background-color: white;
+  color: black;
+}
+.labelp {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+.labelp:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+textarea {
+  resize: none;
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+input,
+textarea {
+  font: inherit;
+}
+fieldset {
+  border: 1px solid var(--highlight-invalid);
+  border: none;
+  padding: 1em;
+  margin-block-end: 1em;
+}
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+.inputp {
+  border: 1px solid var(--highlight-invalid);
+}
+.inputp:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+.versturen {
+  color: rgb(255, 255, 255);
+  background-color: gray;
+  padding: 1em;
+  border: 1em;
+}
+footer dialog::backdrop {
+  background: rgba(109, 108, 123, 0.8);
+  backdrop-filter: blur(0.25em);
+}
+html:has(header dialog:open) {
+  overflow: clip;
+  scrollbar-gutter: stable;
+}
+.formbericht .close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3em;
+  aspect-ratio: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: black;
+  cursor: pointer;
+}
+
+/* navigatiemenu */
+
+.navigatie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  flex-wrap: wrap;
+  position: relative;
+  top: 2em;
+  padding: 1em;
+  gap: 2em;
+}
+
+/* alle drie de knoppen */
+
+.menuknop {
+  background-color: #d5ecf5;
+  color: black;
+  border: none;
+  padding: 1em;
+  border-radius: 1.5em;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* hover */
+
+.menuknop:hover {
+  background-color: #b5dce9;
+}
+
+form:valid button {
+  background-color: #7f89ab;
+}
+fieldset input[type="text"] {
+  padding: 0.5em;
+  width: 32ch;
+}
+fieldset input[type="email"] {
+  padding: 0.5em;
+  width: 40ch;
+}
+footer dialog {
+  background: none;
+  border: none;
+}
+/**************************
+* webring opmaak
+**************************/
+
+.webring ul {
+  padding-left: 0;
+}
+.webring li {
+  list-style: none;
+}
+.webring li a {
+  background-color: #d5ecf5;
+  color: black;
+  padding: 1em 4em 1em 4em;
+  border-radius: 0.5em;
+  text-decoration: none;
+}
+/* .webring {
+  display: none;
+} */

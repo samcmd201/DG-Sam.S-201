@@ -239,6 +239,7 @@ header p {
 
 .poster-inhoud img {
   width: 30%;
+  min-width: 20em;
 }
 .poster-inhoud {
   display: flex;

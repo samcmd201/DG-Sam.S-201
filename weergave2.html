@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="sam" />
+    <meta name="color-scheme" content="dark light" />
+
+    <title>Sam's Gallery</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <link rel="stylesheet" href="./weergave2.css" />
+
+    <!-- Voeg jouw eigen domein toe in data-page -->
+    <script
+      data-page="https://example.com"
+      src="./scripts/main.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navigatie">
+        <!--knop 1 contact dialog-->
+        <button
+          commandfor="neem-contact-op"
+          command="show-modal"
+          class="menuknop"
+        >
+          Contact
+        </button>
+        <!--knop 2 Lyrics vormgeving-->
+        <a class="menuknop" href="letithappen.html">Lyric opdracht</a>
+        <!--knop 3 Learning log-->
+        <a class="menuknop" href="https://github.com/samcmd201/DG-Sam.S-201"
+          >Github Log</a
+        >
+        <!--knop 4 webring?-->
+      </nav>
+      <h1>Welkom in Sam's<span lang="en">gallery</span></h1>
+      <p>
+        Hier vind je een collectie van door mij gemaakte posters
+        <br />
+        Klik op een poster om er meer over te lezen
+      </p>
+    </header>
+
+    <main>
+      <!--poster carousel-->
+
+      <article>
+        <!--poster popovers-->
+        <dialog id="poster1-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster1-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/vampier.png"
+              alt="poster 1 waar de mond van een vampier te zien is met op de achtergrond de tekst bite me"
+            />
+
+            <section class="poster-tekst">
+              <h2>Vampier</h2>
+              <p>
+                In deze halloween poster heb ik de mond, met scherpe hoektanden
+                van een vampier, groot in beeld gebracht en wat effecten zoals
+                grain toegepast. Daarnaast heb ik de woorden bite me in een
+                halloween achtige font een heleboel op de achtergrond gezet om
+                de stemmen in het hoofd van de vampier uit te beelden.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 2-->
+        <dialog id="poster2-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster2-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/frenkie-poster.png"
+              alt="poster 2 over voetballer Frenkie de Jong"
+            />
+
+            <section class="poster-tekst">
+              <h2>Frenkie de Jong</h2>
+              <p>
+                In deze poster heb ik voetballer Frenkie de jong afgebeeld in
+                een donkerblauwe mistige setting. Dit heb ik gedaan met een
+                gradient map en een specifieke brush voor de rook. Ook zijn er
+                details te zien zoals een voetbal en het rugnummer 21.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 3-->
+        <dialog id="poster3-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster3-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/fc-poster.png"
+              alt="poster 3 waar de film Fightclub te zien is"
+            />
+
+            <section class="poster-tekst">
+              <h2>Fight Club</h2>
+              <p>
+                Deze poster gaat over de film Fight club. Ik heb de gezichten
+                van de twee hoofdpersonen in elkaar vervaagd en groot in beeld
+                gebracht omdat in de film deze personen eigenlijk 1 persoon zijn
+                daarnaast heb ik meerdere effecten toegevoegd zoals grain en een
+                gradient map. Ook heb ik voor de titel twee fonts gecombineerd.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 4-->
+        <dialog id="poster4-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster4-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/mbappe.png"
+              alt="poster 4 over voetballer Kylian Mbappe"
+            />
+
+            <section class="poster-tekst">
+              <h2>Kylian Mbappe</h2>
+              <p>
+                In deze poster over voetballer Kylian Mbappe experimenteer ik
+                met hierarchie door veel elemeneten zoals de balken de
+                achtergrond de bloemen en de voetballer over elkaar te plaatsen.
+                Ik gebruik hier textures en een gradient map voor de achtergrond
+                en alles in een roze/paars thema.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 5-->
+        <dialog id="poster5-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster5-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/itwelcometoderry.png"
+              alt="poster 5 over de serie It welcome to derry"
+            />
+
+            <section class="poster-tekst">
+              <h2>It welcome to Derry</h2>
+              <p>
+                Dit is mijn favoriete poster omdat ik veel elementen uit de
+                serie zoals de clown, de ballonnen de omgeving en de kinderen
+                zorgvuldig heb gepositioneerd en heb samengebracht en ik steeds
+                meer dingen bedacht om er bij te doen waardoor ik dit heel leuk
+                vond om te maken omdat je met alle elementen echt iets nieuws
+                maakt.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 6-->
+        <dialog id="poster6-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster6-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/jazz.png"
+              alt="poster 6 waar een jazzspeler te zien is"
+            />
+
+            <section class="poster-tekst">
+              <h2>Jazz</h2>
+              <p>
+                Voor deze poster wilde ik iets doen met een muziek instrument en
+                een zwart wit thema daarnaast gebruikte ik een contrasterende
+                oranje kleur en voegde ik wat dynamische vormen toe.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 7-->
+        <dialog id="poster7-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster7-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/babygroot-poster.png"
+              alt="poster 7 waar babygroot te zien is"
+            />
+
+            <section class="poster-tekst">
+              <h2>Babygroot</h2>
+              <p>
+                Voor deze film poster had ik inspiratie gekregen op tiktok van
+                een poster over stranger things. Ik begon met het uistnijden van
+                het caracter en deze in zwart wit te zetten en wat highlights te
+                geven. Daarna maakt ik de groene cirkels voor de achtergrond en
+                plaatste ik de andere elementen. Ik eindigde met wat textures
+                over de poster maar niet over de tekst te doen.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 8-->
+        <dialog id="poster8-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster8-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/mike-tyson-poster.png"
+              alt="poster 8 waar bokser Mike Tyson te zien is"
+            />
+
+            <section class="poster-tekst">
+              <h2>Mike Tyson</h2>
+              <p>
+                In deze poster gebruik een techniek die ik heb geleerd van een
+                youtube video, ik maak hier mijn eigen streepjes patroon en
+                transform deze daarna om vloeiende vormen te geven. Ik heb eerst
+                alle elementen verzameld en aangepast hoe ik het wilde
+                bijvoorbeeld de brooklyn bridge die in de achtegrond vervaagd.
+                Als laatst gebruikte ik een gradient map en wat textures.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 9-->
+        <dialog id="poster9-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster9-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/damson-idris.png"
+              alt="poster 9 waar acteur Damson Idris te zien is"
+            />
+
+            <section class="poster-tekst">
+              <h2>Damson Idris</h2>
+              <p>
+                Ik vond op pinterest inspiratie om een poster te maken waar je
+                het gezicht van een persoon in vierkanten plaatst en er expres
+                een paar weglaat. Dit heb ik gedaan over de acteur Damson idris
+                vervolgens voegde ik een dynamische vorm toe door een letter met
+                een bijzondere font heel groot te maken. Als laatst voegde ik
+                tekst, gradients en textures toe.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--popover poster 10-->
+        <dialog id="poster10-dialog">
+          <button
+            class="close-poster"
+            commandfor="poster10-dialog"
+            command="close"
+          >
+            X
+          </button>
+
+          <section class="poster-inhoud">
+            <img
+              src="./images/charles-leclerc-poster.png"
+              alt="poster 10 waar formule 1 coureur Charles Leclerc te zien is"
+            />
+
+            <section class="poster-tekst">
+              <h2>Charles Leclerc</h2>
+              <p>
+                In deze poster doe ik hetzelfde als voor mijn Mike Tyson poster
+                waar ik weer de afbeelding het unieke streepjes effect geef. ik
+                voegde het ferrari logo toe en de rode kleur met een gradient
+                map om bij dit ferrari thema te passen.
+              </p>
+            </section>
+          </section>
+        </dialog>
+        <!--poster carousel-->
+        <nav>
+          <ul class="carousel">
+            <!--poster 1-->
+            <li>
+              <button
+                class="poster1"
+                commandfor="poster1-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/vampier.png"
+                  alt="poster 1 waar de mond van een vampier te zien is met op de achtergrond de tekst bite me"
+                />
+              </button>
+            </li>
+            <!--poster 2-->
+            <li>
+              <button
+                class="poster2"
+                commandfor="poster2-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/frenkie-poster.png"
+                  alt="poster 2 waar voetballer Frenkie de Jong te zien is in een donker blauwe mistige achtergrond"
+                />
+              </button>
+            </li>
+            <!--poster 3-->
+            <li>
+              <button
+                class="poster3"
+                commandfor="poster3-dialog"
+                command="show-modal"
+              >
+                <!--light mode poster-->
+                <img
+                  src="./images/fc-poster.png"
+                  alt="poster 3 waar de film Fightclub te zien is in een zwart en paars thema, de gezichten van de twee hoofdpersonen zijn in elkaar vervaagd "
+                />
+              </button>
+            </li>
+            <!--poster 4-->
+            <li>
+              <button
+                class="poster4"
+                commandfor="poster4-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/mbappe.png"
+                  alt="poster 4 over voetballer Kylian Mbappe in een roze thema met bloemen en textures"
+                />
+              </button>
+            </li>
+            <!--poster 5-->
+            <li>
+              <button
+                class="poster5"
+                commandfor="poster5-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/itwelcometoderry.png"
+                  alt="poster 5 over de serie It welcome to derry je ziet de clown in een mistige achtergrond over de groep kinderen kijken in een ijzige omgeving met rode balonnen"
+                />
+              </button>
+            </li>
+            <!--poster 6-->
+            <li>
+              <button
+                class="poster6"
+                commandfor="poster6-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/jazz.png"
+                  alt="poster 6 waar een jazzspeler te zien is in een zwart wit thema met oranje accentkleuren"
+                />
+              </button>
+            </li>
+            <!--poster 7-->
+            <li>
+              <button
+                class="poster7"
+                commandfor="poster7-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/babygroot-poster.png"
+                  alt="poster 7 waar babygroot te zien is in zwart wit voor een groene cirkelvormige achtergrond met informatie over de film"
+                />
+              </button>
+            </li>
+            <!--poster 8-->
+            <li>
+              <button
+                class="poster8"
+                commandfor="poster8-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/mike-tyson-poster.png"
+                  alt="poster 8 waar bokser Mike Tyson te zien is in gestreept effect met quotes en de brooklyn bridge vervaagd in de achtergrond "
+                />
+              </button>
+            </li>
+            <!--poster 9-->
+            <li>
+              <button
+                class="poster9"
+                commandfor="poster9-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/damson-idris.png"
+                  alt="poster 9 waar acteur Damson Idris te zien is verdeeld in vierkanten met een bruine gradient en vloiende vormen"
+                />
+              </button>
+            </li>
+            <!--poster 10-->
+            <li>
+              <button
+                class="poster10"
+                commandfor="poster10-dialog"
+                command="show-modal"
+              >
+                <!--poster-->
+                <img
+                  src="./images/charles-leclerc-poster.png"
+                  alt="poster 10 waar formule 1 coureur Charles Leclerc te zien is in gesteept effect en rood thema met quotes"
+                />
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </article>
+
+      <!--weergave keuze menu-->
+
+      <form class="keuzew">
+        <h2><span lang="en">customize</span> de weergave</h2>
+        <div class="radio-optie">
+          <a href="index.html">Carousel</a>
+        </div>
+        <div class="radio-optie">
+          <input
+            type="radio"
+            id="Organisch"
+            name="fav_weergave"
+            value="Organisch"
+          />
+          <label for="Organisch">Organisch</label>
+        </div>
+        <!--light/dark-->
+        <div class="radio-optie">
+          <input
+            type="radio"
+            id="auto-theme"
+            name="theme"
+            value="auto-theme"
+            checked
+          />
+          <label for="auto-theme">Auto</label>
+        </div>
+
+        <div class="radio-optie">
+          <input
+            type="radio"
+            id="light-theme"
+            name="theme"
+            value="light-theme"
+          />
+          <label for="light-theme">Licht</label>
+        </div>
+
+        <div class="radio-optie">
+          <input type="radio" id="dark-theme" name="theme" value="dark-theme" />
+          <label for="dark-theme">Donker</label>
+        </div>
+      </form>
+    </main>
+
+    <!--berichtformulier-->
+
+    <footer>
+      <dialog id="neem-contact-op" closedby="any">
+        <form
+          action="https://api.web3forms.com/submit"
+          method="POST"
+          class="formbericht"
+        >
+          <button
+            type="button"
+            class="close"
+            aria-label="sluit bericht"
+            commandfor="neem-contact-op"
+            command="close"
+          >
+            X
+          </button>
+          <fieldset>
+            <legend>Jouw berichtje</legend>
+            <label class="labelp">
+              Naam
+              <input type="text" name="naam" class="inputp" />
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Even checken</legend>
+            <label class="labelp">
+              Email
+              <input type="email" name="mail" required class="inputp" />
+            </label>
+            <label class="labelp">
+              <input type="checkbox" required class="inputp" />
+              Ik ga er mee akkoord om deze gegevens te delen, er worden alleen
+              essentiële gegevens opgeslagen om jouw bericht te verwerken, ik
+              deel jouw gegevens niet met derden en verwijder jouw gegevens
+              nadat het contact is gestopt.
+            </label>
+          </fieldset>
+          <label class="labelp">
+            Berichtje
+            <textarea name="bericht"></textarea>
+          </label>
+          <button class="versturen">Versturen</button>
+          <input
+            type="hidden"
+            name="access_key"
+            value="0174182f-4e5e-49bb-94bf-7902c5401324"
+          />
+        </form>
+      </dialog>
+    </footer>
+  </body>
+</html>
